@@ -1,0 +1,1 @@
+# Sequential-Low-High-Low-Pattern-Breakout-with-Dual-Stop-Loss-Volume-Exhaustion-Exit-Strategy
